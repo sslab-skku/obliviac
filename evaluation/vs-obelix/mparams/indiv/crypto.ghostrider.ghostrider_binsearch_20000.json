@@ -1,0 +1,66 @@
+{
+  "t_dcsf": [
+    156,
+    98,
+    155,
+    211
+  ],
+  "s_dcsf": [
+    80261,
+    270,
+    48,
+    8
+  ],
+  "ocycle": [
+    "SwapPeriodicAll",
+    "Store32a",
+    {
+      "Bitwise": "XOR"
+    },
+    "Exit",
+    {
+      "Compare": "LT_S"
+    },
+    "Jif",
+    {
+      "Compare": "NE"
+    },
+    {
+      "Bitwise": "SHL"
+    },
+    "LocalTee",
+    {
+      "Arith": "ADD"
+    },
+    {
+      "Arith": "DIV_S"
+    },
+    {
+      "Arith": "SUB"
+    },
+    {
+      "Compare": "LE_S"
+    },
+    "Load32a",
+    "SeekSp",
+    "Call",
+    {
+      "Compare": "GT_S"
+    },
+    "Ret",
+    "LocalSet",
+    "Jmp",
+    "Jz",
+    "Const32",
+    "LocalGet"
+  ],
+  "ocycle_opt_kind": "minimal",
+  "t_mparam_target": "ghostrider_binsearch_10000",
+  "mem_mparam_target": "ghostrider_binsearch_20000",
+  "data_mem_target": "ghostrider_binsearch_20000",
+  "data_mem_size": 20000,
+  "per_input_t_dcsf": false,
+  "derived_per_size_mem": false,
+  "shared_t_dcsf": true,
+  "shared_t_dcsf_source": "ghostrider_binsearch_10000"
+}

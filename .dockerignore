@@ -1,0 +1,14 @@
+.git
+.venv
+.bench_out
+
+target
+**/target
+
+bench_build
+bench_target
+
+evaluation/vs-obelix
+evaluation/trace_uniformity
+
+*.log

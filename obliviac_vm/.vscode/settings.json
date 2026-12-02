@@ -1,0 +1,3 @@
+{
+    "rust-analyzer.runnables.command": "${env:HOME}/.cargo/bin/cargo",
+}

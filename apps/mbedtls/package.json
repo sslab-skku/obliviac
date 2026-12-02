@@ -1,0 +1,20 @@
+{
+  "name": "mbedtls-wasm",
+  "type": "module",
+  "version": "1.0.0",
+  "main": "prettier.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/lodash": "^4.17.14",
+    "@types/node": "^22.10.7",
+    "glob": "^11.0.1",
+    "lodash": "^4.17.21",
+    "ts": "^0.2.2",
+    "tsx": "^4.19.2"
+  }
+}

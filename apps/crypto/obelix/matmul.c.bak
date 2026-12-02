@@ -1,0 +1,48 @@
+extern unsigned int res[4][4] = {
+    {0, 0, 0, 0},
+    {0, 0, 0, 0},
+    {0, 0, 0, 0},
+    {0, 0, 0, 0}
+};
+
+void multiply(unsigned int r[][4], unsigned int m1[][4], unsigned int m2[][4])
+{
+    unsigned int i, j, k;
+    for (i = 0; i < 4; i++)
+    {
+        for (j = 0; j < 4; j++)
+        {
+            res[j][i] = 0;
+            for (k = 0; k < 4; k++)
+                res[j][i] = res[j][i] + m1[i][k]*m2[k][j];
+        }
+    }
+
+    for (i = 0; i < 4; i++)
+    for (j = 0; j < 4; j++)
+        r[i][j] = res[j][i];
+}
+
+
+int entry(int repeat)
+{
+    unsigned int m1[4][4] = {
+        {1, 2, 3, 4},
+        {5, 6, 7, 8},
+        {9, 10, 11, 12},
+        {13, 14, 15, 16}
+    };
+    unsigned int m2[4][4] = {
+        {1, 2, 3, 4},
+        {5, 6, 7, 8},       
+        {9, 10, 11, 12},
+        {13, 14, 15, 16}
+    };
+
+    for (int i = 0; i < repeat; i++){
+        multiply(r, m1, m2);
+    }
+
+    return 0;
+}
+

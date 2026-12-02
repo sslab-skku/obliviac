@@ -1,0 +1,108 @@
+Version: 1 Module
+========== Type Section =================================================
+[-] Total types: 5
+	 [4mindex[0m [4mtype      [0m
+	  0 FuncType { params: [I32], results: [I32] }
+	  1 FuncType { params: [], results: [] }
+	  2 FuncType { params: [I32], results: [] }
+	  3 FuncType { params: [], results: [I32] }
+	  4 FuncType { params: [I32, I32], results: [I32] }
+========== Function Section =================================================
+[-] Total functions: 10
+	 1          FuncType { params: [], results: [] }
+	 2          FuncType { params: [I32], results: [] }
+	 0          FuncType { params: [I32], results: [I32] }
+	 0          FuncType { params: [I32], results: [I32] }
+	 0          FuncType { params: [I32], results: [I32] }
+	 3          FuncType { params: [], results: [I32] }
+	 4          FuncType { params: [I32, I32], results: [I32] }
+	 3          FuncType { params: [], results: [I32] }
+	 2          FuncType { params: [I32], results: [] }
+	 0          FuncType { params: [I32], results: [I32] }
+========== Table Section =================================================
+========== Table Section =================================================
+	 [4minitial   [0m [4mmaximum   [0m
+========== Memory Section =================================================
+	 [4minitial    maximum    page_size_log2[0m
+	 1          Some(1)    None      
+========== Global Section =================================================
+	 [4minit_expr                                                   [0m [4mtype                                    [0m
+	 ConstExpr { offset: 64, data: [65, 160, 34, 11] }            GlobalType { content_type: I32, mutable: true, shared: false }
+	 ConstExpr { offset: 70, data: [65, 0, 11] }                  GlobalType { content_type: I32, mutable: true, shared: false }
+========== Export Section =================================================
+Export: Export { name: "memory", kind: Memory, index: 0 }
+Export: Export { name: "entry", kind: Func, index: 4 }
+Export: Export { name: "__errno_location", kind: Func, index: 5 }
+Export: Export { name: "__indirect_function_table", kind: Table, index: 0 }
+Export: Export { name: "stackSave", kind: Func, index: 7 }
+Export: Export { name: "stackRestore", kind: Func, index: 8 }
+Export: Export { name: "stackAlloc", kind: Func, index: 9 }
+========== Code Section =================================================
+Found code section with 10 function bodies.
+========== Code Section Entry =================================================
+========== Code Section Entry =================================================
+========== Code Section Entry =================================================
+========== Code Section Entry =================================================
+========== Code Section Entry =================================================
+========== Code Section Entry =================================================
+========== Code Section Entry =================================================
+========== Code Section Entry =================================================
+========== Code Section Entry =================================================
+========== Code Section Entry =================================================
+========== Data Section =================================================
+Skipping payload: CustomSection(CustomSectionReader { name: "name", data_offset: 3343, data: "...", range: 3338..3975 })
+Skipping payload: End(3975)
+=== Start of function 0 ===
+Function type: FuncType { params: [], results: [] }
+Args: []
+Return type: 0
+    End with no matching block-> Inserting return                                                                                                                                      ; stack_depth = 0
+=== End of function 0 ===
+=== Start of function 1 ===
+Function type: FuncType { params: [I32], results: [] }
+Args: [I32]
+Return type: 0
+    End with no matching block-> Inserting return                                                                                                                                      ; stack_depth = 0
+=== End of function 1 ===
+=== Start of function 2 ===
+Function type: FuncType { params: [I32], results: [I32] }
+Args: [I32]
+Return type: 1
+=== End of function 2 ===
+=== Start of function 3 ===
+Function type: FuncType { params: [I32], results: [I32] }
+Args: [I32]
+Return type: 1
+=== End of function 3 ===
+=== Start of function 4 ===
+Function type: FuncType { params: [I32], results: [I32] }
+Args: [I32]
+Return type: 1
+=== End of function 4 ===
+=== Start of function 5 ===
+Function type: FuncType { params: [], results: [I32] }
+Args: []
+Return type: 1
+=== End of function 5 ===
+=== Start of function 6 ===
+Function type: FuncType { params: [I32, I32], results: [I32] }
+Args: [I32, I32]
+Return type: 1
+=== End of function 6 ===
+=== Start of function 7 ===
+Function type: FuncType { params: [], results: [I32] }
+Args: []
+Return type: 1
+=== End of function 7 ===
+=== Start of function 8 ===
+Function type: FuncType { params: [I32], results: [] }
+Args: [I32]
+Return type: 0
+    End with no matching block-> Inserting return                                                                                                                                      ; stack_depth = 0
+=== End of function 8 ===
+=== Start of function 9 ===
+Function type: FuncType { params: [I32], results: [I32] }
+Args: [I32]
+Return type: 1
+=== End of function 9 ===
+Done reading WASM module.

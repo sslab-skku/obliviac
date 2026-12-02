@@ -1,0 +1,46 @@
+{
+  "t_dcsf": [
+    5,
+    63,
+    549,
+    667
+  ],
+  "s_dcsf": [
+    7104,
+    7188,
+    96,
+    8
+  ],
+  "ocycle": [
+    "SwapPeriodicAll",
+    "Store32a",
+    "MuxAddSubMul",
+    "SwapPeriodicAll",
+    "Const32",
+    "Const32",
+    "SwapPeriodicAll",
+    "Load32a",
+    "Const32",
+    "Ret",
+    "MuxBitwise",
+    "LocalGet",
+    "SwapPeriodicAll",
+    "Const32",
+    "MuxBitwise",
+    "SeekSp",
+    "SwapPeriodicAll",
+    "MuxAddSubMul",
+    "SwapPeriodicAll",
+    "MuxBitwise",
+    "Load32a",
+    "Jz",
+    "Jmp",
+    "LocalSet",
+    "SwapPeriodicAll",
+    "LocalTee",
+    "Store8a",
+    "Load8a",
+    "MuxCompare",
+    "Call"
+  ]
+}

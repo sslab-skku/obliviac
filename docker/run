@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+cd ..
+
+if ! docker image inspect obliviac >/dev/null 2>&1; then
+    echo "[Build docker] Building the docker image for OBLIVIAC..."
+    ./docker/build.sh
+fi
+
+DOCKER_ARGS=()
+LOCAL_ENV_ARGS=()
+
+while (($#)); do
+    case "$1" in
+        -e|--env)
+            if (($# < 2)); then
+                echo "docker/run: missing value for $1" >&2
+                exit 2
+            fi
+            DOCKER_ARGS+=("-e" "$2")
+            if [[ "$2" == *=* ]]; then
+                LOCAL_ENV_ARGS+=("$2")
+            elif [[ "$2" =~ ^[A-Za-z_][A-Za-z0-9_]*$ && -v "$2" ]]; then
+                LOCAL_ENV_ARGS+=("$2=${!2}")
+            fi
+            shift 2
+            ;;
+        --)
+            shift
+            break
+            ;;
+        *)
+            break
+            ;;
+    esac
+done
+
+mkdir -p ./tmp/obliviac-cargo-registry
+mkdir -p ./tmp/obliviac-cargo-git
+
+docker run --rm -it --init --security-opt seccomp=unconfined --cap-add=SYS_PTRACE \
+    --platform=linux/amd64 \
+    --user "$(id -u):$(id -g)" \
+    -v /etc/passwd:/etc/passwd:ro \
+    -v /etc/group:/etc/group:ro \
+    -v "$PWD:/workspace/obliviac-public" \
+    -v ./tmp/obliviac-cargo-registry:/usr/local/cargo/registry \
+    -v ./tmp/obliviac-cargo-git:/usr/local/cargo/git \
+    -w /workspace/obliviac-public \
+    "${DOCKER_ARGS[@]}" \
+    obliviac \
+    "$@"

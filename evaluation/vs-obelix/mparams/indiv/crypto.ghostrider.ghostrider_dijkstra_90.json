@@ -1,0 +1,83 @@
+{
+  "t_dcsf": [
+    47,
+    40,
+    4387,
+    5872
+  ],
+  "s_dcsf": [
+    33389,
+    555,
+    56,
+    8
+  ],
+  "ocycle": [
+    "SwapPeriodicAll",
+    "Jz",
+    "SeekSp",
+    {
+      "Arith": "ADD"
+    },
+    "Ret",
+    {
+      "Arith": "MUL"
+    },
+    "SwapPeriodicAll",
+    "Load32a",
+    "Jmp",
+    "Call",
+    "LocalSet",
+    "Const32",
+    "SwapPeriodicAll",
+    "Store32a",
+    "MuxBitwise",
+    "LocalTee",
+    "Jif",
+    "LocalGet",
+    "SwapPeriodicAll",
+    "MuxCompare",
+    {
+      "Arith": "SUB"
+    },
+    "Exit",
+    {
+      "Arith": "ADD"
+    },
+    "LocalSet",
+    "SwapPeriodicAll",
+    "Const32",
+    "LocalGet",
+    {
+      "Arith": "ADD"
+    },
+    "LocalSet",
+    "Const32",
+    "SwapPeriodicAll",
+    "LocalGet",
+    "LocalSet",
+    "Const32",
+    "LocalGet",
+    "Const32",
+    "SwapPeriodicAll",
+    "LocalGet",
+    "Const32",
+    "LocalGet",
+    "Const32",
+    "LocalGet",
+    "SwapPeriodicAll",
+    "Const32",
+    "LocalGet",
+    "Const32",
+    "Const32",
+    "Const32",
+    "SwapPeriodicAll",
+    "Const32"
+  ],
+  "ocycle_opt_kind": "single",
+  "t_mparam_target": "ghostrider_dijkstra_90",
+  "mem_mparam_target": "ghostrider_dijkstra_90",
+  "data_mem_target": "ghostrider_dijkstra_90",
+  "data_mem_size": 90,
+  "per_input_t_dcsf": true,
+  "derived_per_size_mem": false
+}

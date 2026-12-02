@@ -1,0 +1,55 @@
+{
+  "t_dcsf": [
+    21,
+    518,
+    2268,
+    1541
+  ],
+  "s_dcsf": [
+    32253,
+    251,
+    32,
+    8
+  ],
+  "ocycle": [
+    "SwapPeriodicAll",
+    {
+      "Arith": "SUB"
+    },
+    "Store32a",
+    {
+      "Bitwise": "SHL"
+    },
+    {
+      "Arith": "REM"
+    },
+    {
+      "Bitwise": "XOR"
+    },
+    {
+      "Bitwise": "SHR_S"
+    },
+    "LocalTee",
+    "Load32a",
+    {
+      "Arith": "ADD"
+    },
+    {
+      "Compare": "NE"
+    },
+    {
+      "Compare": "EQ"
+    },
+    "SeekSp",
+    "Call",
+    {
+      "Compare": "GT_S"
+    },
+    "Ret",
+    "LocalSet",
+    "Jmp",
+    "Jz",
+    "Const32",
+    "LocalGet"
+  ]
+}

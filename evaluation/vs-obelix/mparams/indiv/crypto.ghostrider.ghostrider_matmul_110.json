@@ -1,0 +1,81 @@
+{
+  "t_dcsf": [
+    200,
+    200,
+    200,
+    200
+  ],
+  "s_dcsf": [
+    145457,
+    367,
+    64,
+    8
+  ],
+  "ocycle": [
+    "SwapPeriodicAll",
+    {
+      "Arith": "ADD"
+    },
+    "Ret",
+    "Store32a",
+    "SeekSp",
+    {
+      "Arith": "MUL"
+    },
+    "SwapPeriodicAll",
+    "Load32a",
+    "LocalSet",
+    "MuxCompare",
+    "Jmp",
+    {
+      "Arith": "SUB"
+    },
+    "SwapPeriodicAll",
+    "Call",
+    "Exit",
+    "Const32",
+    "LocalTee",
+    "LocalGet",
+    "SwapPeriodicAll",
+    "Jz",
+    "MuxBitwise",
+    {
+      "Arith": "ADD"
+    },
+    "LocalSet",
+    "Const32",
+    "SwapPeriodicAll",
+    "LocalGet",
+    "LocalSet",
+    "Const32",
+    "LocalGet",
+    "LocalSet",
+    "SwapPeriodicAll",
+    "Const32",
+    "LocalGet",
+    "LocalSet",
+    "Const32",
+    "LocalGet",
+    "SwapPeriodicAll",
+    "Const32",
+    "LocalGet",
+    "Const32",
+    "LocalGet",
+    "Const32",
+    "SwapPeriodicAll",
+    "LocalGet",
+    "Const32",
+    "Const32",
+    "Const32",
+    "Const32",
+    "SwapPeriodicAll",
+    "Const32"
+  ],
+  "ocycle_opt_kind": "single",
+  "t_mparam_target": "ghostrider_matmul_110",
+  "mem_mparam_target": "ghostrider_matmul_110",
+  "data_mem_target": "ghostrider_matmul_110",
+  "data_mem_size": 110,
+  "per_input_t_dcsf": true,
+  "derived_per_size_mem": false
+}

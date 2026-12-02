@@ -1,0 +1,7 @@
+[submodule "mbedtls-wasm"]
+	path = mbedtls-wasm
+	url = https://github.com/ARMmbed/mbedtls
+
+[submodule "mbedtls-native"]
+	path = mbedtls-native
+	url = https://github.com/ARMmbed/mbedtls

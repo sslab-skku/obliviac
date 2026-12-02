@@ -1,0 +1,17 @@
+group                 target                        idv
+--------------------  ---------------------  ----------
+real_world/libsodium  aead_chacha20poly1305    86583125
+real_world/libsodium  base64                    6588326
+real_world/libsodium  chacha20                 75573002
+real_world/libsodium  hmacsha256              263481747
+real_world/libsodium  hsalsa20                 20008450
+real_world/libsodium  sha512                  117660664
+real_world/libsodium  siphashx24                5772368
+real_world/libsodium  generichash            1495888572
+real_world/libsodium  bin2hex                   3409483
+real_world/libsodium  kdf                    1293046260
+real_world/libsodium  onetimeauth             126043648
+real_world/mbedtls    eval_aes                 78739480
+real_world/mbedtls    eval_base64               6433943
+real_world/mbedtls    eval_chacha20            39290458
+real_world/mbedtls    eval_md5                  6654298

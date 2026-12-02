@@ -1,0 +1,70 @@
+FROM ubuntu:22.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+ENV RUST_VERSION=1.85.0
+ENV RUSTUP_HOME=/usr/local/rustup
+ENV CARGO_HOME=/usr/local/cargo
+ENV PATH=/usr/local/cargo/bin:/workspace/obliviac-public/binaryen/bin:/workspace/obliviac-public/target/release:/usr/local/bin:${PATH}
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    autoconf \
+    automake \
+    build-essential \
+    ca-certificates \
+    ccache \
+    clang \
+    clang-13 \
+    clang-14 \
+    cmake \
+    emscripten \
+    git \
+    libssl-dev \
+    libtool \
+    libxml2-dev \
+    make \
+    ninja-build \
+    nodejs \
+    pkg-config \
+    python3 \
+    python3-pip \
+    rsync \
+    wabt \
+    wget \
+    xz-utils \
+    zlib1g-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN wget -O /tmp/rustup-init.sh https://sh.rustup.rs \
+    && sh /tmp/rustup-init.sh -y --profile minimal --default-toolchain "${RUST_VERSION}" \
+    && rm /tmp/rustup-init.sh \
+    && chmod -R a+w "${RUSTUP_HOME}" "${CARGO_HOME}" \
+    && rustc --version \
+    && cargo --version
+
+# COPY binaryen /tmp/binaryen
+
+# RUN cmake -S /tmp/binaryen -B /tmp/binaryen-build -G Ninja \
+#         -DCMAKE_BUILD_TYPE=Release \
+#         -DBUILD_TESTS=OFF \
+#         -DBUILD_LLVM_DWARF=ON \
+#         -DBUILD_STATIC_LIB=ON \
+#         -DINSTALL_LIBS=OFF \
+#     && cmake --build /tmp/binaryen-build --target wasm-opt -j"$(nproc)" \
+#     && install -m 0755 /tmp/binaryen-build/bin/wasm-opt /usr/local/bin/wasm-opt \
+#     && rm -rf /tmp/binaryen /tmp/binaryen-build \
+#     && wasm-opt --version
+
+RUN apt-get update && apt-get install -y \
+    gdb \
+    ltrace \
+    lld \
+    python3.10-venv \
+    lld-14
+
+
+WORKDIR /workspace/obliviac-public
+
+ENV PATH=/workspace/obliviac-public/binaryen/build/bin:${PATH}
+
+ENTRYPOINT []
+CMD ["/bin/bash"]

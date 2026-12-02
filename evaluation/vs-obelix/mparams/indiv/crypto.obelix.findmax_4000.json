@@ -1,0 +1,39 @@
+{
+  "t_dcsf": [
+    291,
+    258,
+    620,
+    362
+  ],
+  "s_dcsf": [
+    16253,
+    179,
+    40,
+    8
+  ],
+  "ocycle": [
+    "SwapPeriodicAll",
+    {
+      "Arith": "ADD"
+    },
+    {
+      "Compare": "LT_S"
+    },
+    "LocalTee",
+    "Load32a",
+    {
+      "Arith": "SUB"
+    },
+    "SeekSp",
+    "Call",
+    {
+      "Compare": "GT_S"
+    },
+    "Ret",
+    "LocalSet",
+    "Jmp",
+    "Jz",
+    "Const32",
+    "LocalGet"
+  ]
+}
