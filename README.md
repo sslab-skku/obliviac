@@ -1,5 +1,5 @@
 # OBLIVIAC: A Principled Virtual Architecture for Oblivious Computation
-This repository contains the implementation for [OBLIVIAC: A Principled Virtual Architecture for Oblivious Computation (SP '26)](https://www.computer.org/csdl/proceedings-article/sp/2027/553600a436/2lvCUsKb3J6)
+This repository contains the implementation for [OBLIVIAC: A Principled Virtual Architecture for Oblivious Computation (SP '26)](https://www.computer.org/csdl/proceedings-article/sp/2027/553600a436/2lvCUsKb3J6).
 
 
 ## Quickstart & Playground
